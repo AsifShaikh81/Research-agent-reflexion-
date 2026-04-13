@@ -1,0 +1,2 @@
+lots of bug encountered using groq llm
+later upgrade to opeanAI or some other compatible model
